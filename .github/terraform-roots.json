@@ -1,0 +1,12 @@
+{
+  "terraform_version": "1.15.6",
+  "roots": [
+    {
+      "name": "checkout",
+      "dir": "checkout",
+      "watch": [],
+      "plan_role_var": "TF_PLAN_ROLE_ARN_CHECKOUT",
+      "apply_role_var": "TF_APPLY_ROLE_ARN_CHECKOUT"
+    }
+  ]
+}
