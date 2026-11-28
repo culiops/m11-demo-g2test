@@ -12,3 +12,5 @@ Who owns the `checkout` root at each moment (never both at once):
    `gh workflow disable deploy.yml`, so the Atlantis webhook never races the workflow.
 
 Roots and the Terraform version live in `.github/terraform-roots.json`.
+
+Note: G2 measurement commit, no Terraform change.
