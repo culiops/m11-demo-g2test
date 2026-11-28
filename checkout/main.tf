@@ -37,7 +37,7 @@ resource "aws_autoscaling_group" "checkout" {
 
   min_size         = 0
   desired_capacity = 0
-  max_size         = 6
+  max_size         = 12
 
   health_check_type         = "EC2"
   health_check_grace_period = 120
