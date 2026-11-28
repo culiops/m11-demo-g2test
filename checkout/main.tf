@@ -40,7 +40,7 @@ resource "aws_autoscaling_group" "checkout" {
   max_size         = 12
 
   health_check_type         = "EC2"
-  health_check_grace_period = 120
+  health_check_grace_period = 90
 
   launch_template {
     id      = aws_launch_template.checkout.id
